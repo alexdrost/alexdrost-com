@@ -1,0 +1,16 @@
+{
+  "_comment": "Single source of truth for which routes exist. sitemap.xml is generated from `routes` — add a route here and run `node tools/build.mjs` whenever a Phase B page or a Thoughts post ships. Never hand-edit sitemap.xml.",
+  "origin": "https://alexdrost.com",
+  "phase": "A",
+  "routes": [
+    { "path": "/",          "file": "index.html",     "title": "Alex Drost | Advisor, Speaker & CPA — Detroit, MI" },
+    { "path": "/about",     "file": "about.html",     "title": "About Alex Drost | Advisor, Speaker & CPA" },
+    { "path": "/bookshelf", "file": "bookshelf.html", "title": "What I'm Reading | Alex Drost" },
+    { "path": "/connect",   "file": "connect.html",   "title": "Contact Alex Drost | Speaking & Advisory Inquiries" }
+  ],
+  "phaseB": [
+    { "path": "/thoughts",  "title": "Thoughts | Alex Drost",  "shipsWhen": "2 pieces written" },
+    { "path": "/speaking",  "title": "Speaking | Alex Drost",  "shipsWhen": "Real topics + real venues supplied" },
+    { "path": "/[tbd]",     "title": "TBD",                    "shipsWhen": "Page name + contents decided (recommendation: “Off the Clock”)" }
+  ]
+}

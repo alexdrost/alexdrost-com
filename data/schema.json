@@ -1,0 +1,80 @@
+{
+  "_comment": "CANONICAL Person JSON-LD for the whole portfolio, transcribed from the Notion note 'Drost web portfolio — credential blocks, sameAs array, and Person/Organization JSON-LD' (rev. 2026-08-01). `tools/build.mjs` injects this into every page so the sameAs array is byte-identical everywhere by construction rather than by discipline. Edit here, run the build, never hand-edit the <script type=application/ld+json> blocks in the HTML. When drost.group or branchoutpodcast.com go live, add them to sameAs here and rebuild — one edit updates all four pages.",
+
+  "_sameAsDeviations": {
+    "businessofaccounting.com": "Notion lists https://businessofaccounting.com. That domain is NXDOMAIN. The live property is https://thebusinessofaccounting.com (which is what drost.us links to). Corrected — Notion's reasoning for including it is right, the URL had a typo.",
+    "drost.group": "Notion lists https://drost.group. That domain is NXDOMAIN as of 2026-08-01. Held out under Notion's own stated standard — the same one it applies to branchoutpodcast.com: a domain that is owned but not live does not go in sameAs. Add on launch.",
+    "alex.drost.us": "Kept per the canonical array, but it currently 302-redirects to drost.us rather than serving its own page. Worth fixing at the source.",
+    "alexdrost.com": "Self-reference retained deliberately, per Notion: search engines ignore self-references, and one byte-identical array everywhere beats nine hand-maintained variants. This SUPERSEDES the Build Handoff QA item 'sameAs excludes alexdrost.com itself' — the Notion note is newer and is designated canonical."
+  },
+
+  "person": {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "@id": "https://alexdrost.com/#person",
+    "name": "Alex Drost",
+    "jobTitle": "Advisor & Speaker",
+    "description": "CPA and advisor who sees the through-line — connecting business models, strategy, and execution.",
+    "url": "https://alexdrost.com",
+    "image": "https://alexdrost.com/alex-drost.jpg",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Detroit",
+      "addressRegion": "MI",
+      "addressCountry": "US"
+    },
+    "hasCredential": {
+      "@type": "EducationalOccupationalCredential",
+      "credentialCategory": "Professional License",
+      "name": "Certified Public Accountant (CPA)",
+      "recognizedBy": {
+        "@type": "Organization",
+        "name": "Michigan Department of Licensing and Regulatory Affairs"
+      }
+    },
+    "alumniOf": [
+      { "@type": "CollegeOrUniversity", "name": "Northwood University" },
+      { "@type": "CollegeOrUniversity", "name": "Walsh College" }
+    ],
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Connection Builders",
+      "url": "https://connection.builders"
+    },
+    "knowsAbout": [
+      "Middle Market",
+      "Mergers and Acquisitions",
+      "Corporate Finance",
+      "Private Capital Markets",
+      "Strategy",
+      "Business Development",
+      "Business Model Design",
+      "Professional Services Firm Strategy"
+    ],
+    "sameAs": [
+      "https://alexdrost.com",
+      "https://drost.us",
+      "https://alex.drost.us",
+      "https://bookshelf.drost.us",
+      "https://vibe.drost.us",
+      "https://thebusinessofaccounting.com",
+      "https://connection.builders",
+      "https://www.linkedin.com/in/adrost/"
+    ]
+  },
+
+  "_pageGated": "Fields that make a factual claim ship ONLY on the pages that visibly display them. Every page carries the same @id, so the graph still resolves to a single entity — the claims simply aren't asserted where they aren't shown. Add a page here only after the corresponding content is visible on it.",
+  "pageGated": {
+    "hasCredential": ["/about"],
+    "alumniOf": ["/about"],
+    "worksFor": ["/about"],
+    "address": ["/about", "/connect"]
+  },
+
+  "_pending": {
+    "branchoutpodcast.com": "Domain owned, site not live. Add to sameAs on launch.",
+    "drost.group": "Add to sameAs on launch.",
+    "podcastShowUrls": "Apple Podcasts and Spotify show URLs for Branch Out — strong third-party corroborating nodes once supplied.",
+    "organizationBlock": "The ProfessionalService/Organization JSON-LD in the Notion note belongs on drost.group, not here. Phone (248-544-7007) lives there and NEVER on the Person."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "alexdrost-com",
+  "private": true,
+  "version": "1.0.0",
+  "description": "alexdrost.com — static personal site. Phase A: Home, About, Bookshelf, Connect.",
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "sync": "node tools/build.mjs --sync",
+    "qa": "node tools/qa.mjs",
+    "qa:links": "node tools/qa.mjs --links",
+    "check": "node tools/build.mjs && node tools/qa.mjs --links",
+    "serve": "npx --yes serve -l 4321 ."
+  }
+}

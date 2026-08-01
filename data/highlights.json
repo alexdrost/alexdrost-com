@@ -1,0 +1,78 @@
+{
+  "_comment": "Curated Bookshelf highlights for alexdrost.com/bookshelf. This file is the ONLY place to edit the highlights — run `node tools/build.mjs` afterwards to regenerate bookshelf.html. `id` matches the entry id in the upstream catalog at https://bookshelf.drost.us/books.json, which lets `node tools/build.mjs --sync` verify author/year against the catalog and warn if a book has been removed. Titles are stored here because the upstream catalog currently ships every title as an empty string (see README → Known upstream issues).",
+  "source": "https://bookshelf.drost.us/books.json",
+  "catalogUrl": "https://bookshelf.drost.us",
+  "status": "DRAFT — selections and 'why' lines written by Cowork from Alex's own catalog. Real titles, no inventions. Alex to edit or swap before launch.",
+  "books": [
+    {
+      "id": "35863927",
+      "title": "How Clients Buy",
+      "author": "Tom McMakin & Doug Fletcher",
+      "year": 2018,
+      "why": "Built from interviews with hundreds of actual buyers instead of from theory, which is why it's the rare business development book that survives contact with a real firm."
+    },
+    {
+      "id": "38740751",
+      "title": "The Snowball System",
+      "author": "Mo Bunnell",
+      "year": 2018,
+      "why": "Makes the case that business development is a process you can learn, not a personality you either have or you don't. If you've ever heard a partner say “I'm just not a rainmaker,” hand them this."
+    },
+    {
+      "id": "10009377",
+      "title": "The 12 Week Year",
+      "author": "Brian P. Moran & Michael Lennington",
+      "year": 2013,
+      "why": "One observation, well made: annual planning fails because twelve months is long enough to procrastinate for eleven of them. I've watched the shorter cadence change how teams operate."
+    },
+    {
+      "id": "407999",
+      "title": "Competitive Strategy",
+      "author": "Michael E. Porter",
+      "year": 1980,
+      "why": "Forty-plus years old and still the cleanest structural way to look at an industry. A lot of what gets sold as strategy today is a diluted version of what's already in here."
+    },
+    {
+      "id": "29342515",
+      "title": "The Coaching Habit",
+      "author": "Michael Bungay Stanier",
+      "year": 2016,
+      "why": "Seven questions, and the discipline to ask them instead of jumping straight to advice. Short enough to read twice, hard enough that most people still don't do it."
+    },
+    {
+      "id": "30197119",
+      "title": "Liminal Thinking",
+      "author": "Dave Gray",
+      "year": 2016,
+      "why": "About noticing that your beliefs are constructions built on partial information. Useful in any room where two smart people are certain of opposite things."
+    },
+    {
+      "id": "40109367",
+      "title": "Dare to Lead",
+      "author": "Brené Brown",
+      "year": 2018,
+      "why": "The vulnerability research translated into behaviors a leadership team can actually practice. The translation is the valuable part."
+    },
+    {
+      "id": "40121378",
+      "title": "Atomic Habits",
+      "author": "James Clear",
+      "year": 2018,
+      "why": "Everyone has read it, which is a fair reason to be suspicious of it, and it's still right. Systems over goals, compounding over intensity."
+    },
+    {
+      "id": "23692271",
+      "title": "Sapiens",
+      "author": "Yuval Noah Harari",
+      "year": 2011,
+      "why": "A reminder that most of what holds an organization together — money, firms, titles — are shared fictions we agreed to believe. Changed how I think about culture."
+    },
+    {
+      "id": "25489625",
+      "title": "Between the World and Me",
+      "author": "Ta-Nehisi Coates",
+      "year": 2015,
+      "why": "Not a work book, and that's the point. Some of what I read is meant to make the world bigger rather than make me better at my job."
+    }
+  ]
+}
