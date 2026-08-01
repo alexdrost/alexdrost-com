@@ -2,7 +2,7 @@
   "name": "alexdrost-com",
   "private": true,
   "version": "1.0.0",
-  "description": "alexdrost.com — static personal site. Phase A: Home, About, Bookshelf, Connect.",
+  "description": "alexdrost.com — static personal site served from ./public by Cloudflare Workers Static Assets.",
   "type": "module",
   "engines": { "node": ">=18" },
   "scripts": {
@@ -11,6 +11,11 @@
     "qa": "node tools/qa.mjs",
     "qa:links": "node tools/qa.mjs --links",
     "check": "node tools/build.mjs && node tools/qa.mjs --links",
-    "serve": "npx --yes serve -l 4321 ."
+    "serve": "npx --yes serve -l 4321 public",
+    "deploy": "wrangler deploy",
+    "preview": "wrangler dev"
+  },
+  "devDependencies": {
+    "wrangler": "^4.118.0"
   }
 }

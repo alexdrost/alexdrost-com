@@ -1,0 +1,36 @@
+{
+  // alexdrost.com — Cloudflare Workers Static Assets.
+  //
+  // This file is committed on purpose. Without it, `wrangler deploy` generates
+  // its own config with `"directory": "."` and then tries to upload the WHOLE
+  // repo as site assets — including the node_modules it just installed for
+  // itself. node_modules/workerd/bin/workerd is 122 MiB, the per-asset ceiling
+  // is 25 MiB, and the deploy fails. Pointing at ./public fixes that and also
+  // keeps tools/, data/, and the internal .md docs off the public internet.
+  //
+  // There is no Worker script. This is an assets-only Worker: Cloudflare serves
+  // the files in ./public directly. Nothing here needs a build step.
+
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "alexdrost-com",
+  "compatibility_date": "2026-08-01",
+
+  "assets": {
+    "directory": "./public",
+
+    // Canonical URLs on this site are extensionless with NO trailing slash
+    // (https://alexdrost.com/about). drop-trailing-slash serves about.html at
+    // /about and 308-redirects both /about.html and /about/ to it, so every
+    // route has exactly one address and it matches the <link rel="canonical">
+    // and sitemap.xml entries. Do not change this to force-trailing-slash
+    // without regenerating both.
+    "html_handling": "drop-trailing-slash",
+
+    // Unknown paths get the styled 404 page rather than a bare Cloudflare error.
+    "not_found_handling": "404-page"
+  },
+
+  "observability": {
+    "enabled": true
+  }
+}

@@ -1,5 +1,6 @@
 {
-  "_comment": "Single source of truth for which routes exist. sitemap.xml is generated from `routes` — add a route here and run `node tools/build.mjs` whenever a Phase B page or a Thoughts post ships. Never hand-edit sitemap.xml.",
+  "_comment": "Single source of truth for which routes exist. `file` paths are relative to publicDir. sitemap.xml is generated from `routes` — add a route here and run `node tools/build.mjs` whenever a Phase B page or a Thoughts post ships. Never hand-edit sitemap.xml.",
+  "publicDir": "public",
   "origin": "https://alexdrost.com",
   "phase": "A",
   "routes": [

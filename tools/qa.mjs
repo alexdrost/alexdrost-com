@@ -44,13 +44,18 @@ const bodyText = (html) =>
 const read = (p) => readFile(join(ROOT, p), 'utf8');
 const exists = (p) => access(join(ROOT, p)).then(() => true, () => false);
 
+// Everything servable lives under public/. tools/, data/, and the internal .md
+// docs sit outside it on purpose so they are never deployed or crawlable.
+const PUBLIC = 'public';
+const pub = (p) => `${PUBLIC}/${p.replace(/^\//, '')}`;
+
 const site = JSON.parse(await read('data/site.json'));
 const ORIGIN = site.origin.replace(/\/$/, '');
 
 const pages = [];
 for (const r of site.routes) {
-  if (!(await exists(r.file))) { fail(`route ${r.path} → missing file ${r.file}`); continue; }
-  pages.push({ ...r, html: await read(r.file) });
+  if (!(await exists(pub(r.file)))) { fail(`route ${r.path} → missing file ${pub(r.file)}`); continue; }
+  pages.push({ ...r, html: await read(pub(r.file)) });
 }
 
 const pick = (html, re) => (html.match(re) || [])[1];
@@ -163,9 +168,9 @@ for (const p of pages) {
     fail(`${p.path} — image is "${json.image}", expected the canonical "${CANON.person.image}"`);
 }
 
-const imgPath = CANON.person.image.replace(ORIGIN, '').replace(/^\//, '');
-if (!(await exists(imgPath))) fail(`canonical image ${CANON.person.image} — file "${imgPath}" is not in the repo`);
-else pass(`canonical image present at /${imgPath} and referenced identically on every page`);
+const imgPath = CANON.person.image.replace(ORIGIN, '');
+if (!(await exists(pub(imgPath)))) fail(`canonical image ${CANON.person.image} — file "${imgPath}" is not in the repo`);
+else pass(`canonical image present at ${imgPath} and referenced identically on every page`);
 
 for (const u of CANON.person.sameAs)
   if (/^https:\/\/(www\.)?alexdrost\.com/.test(u))
@@ -177,16 +182,16 @@ passIf(mSchema, 'JSON-LD generated, single stable @id, canonical sameAs, asserts
 
 head('robots.txt & sitemap.xml');
 
-if (!(await exists('robots.txt'))) fail('robots.txt missing');
+if (!(await exists(pub('robots.txt')))) fail('robots.txt missing from public/');
 else {
-  const rb = await read('robots.txt');
+  const rb = await read(pub('robots.txt'));
   if (!rb.includes(`Sitemap: ${ORIGIN}/sitemap.xml`)) fail('robots.txt does not point at the sitemap');
   else pass('robots.txt present and references the sitemap');
 }
 
-if (!(await exists('sitemap.xml'))) fail('sitemap.xml missing — run `node tools/build.mjs`');
+if (!(await exists(pub('sitemap.xml')))) fail('sitemap.xml missing from public/ — run `node tools/build.mjs`');
 else {
-  const sm = await read('sitemap.xml');
+  const sm = await read(pub('sitemap.xml'));
   const locs = all(sm, /<loc>([^<]+)<\/loc>/g);
   const want = site.routes.map((r) => (r.path === '/' ? `${ORIGIN}/` : `${ORIGIN}${r.path}`));
 
@@ -243,7 +248,7 @@ let internalOk = true;
 for (const href of internal) {
   const clean = href.split(/[?#]/)[0];
   const isRoute = liveRoutes.has(clean);
-  const isFile = await exists(clean.replace(/^\//, ''));
+  const isFile = await exists(pub(clean));
   if (!isRoute && !isFile) { fail(`internal link "${href}" resolves to nothing`); internalOk = false; }
 }
 if (internalOk) pass(`${internal.size} internal links all resolve`);
@@ -330,6 +335,60 @@ const n = highlights.books.length;
 if (n < 8 || n > 12) fail(`bookshelf has ${n} highlights — must be 8–12, not the full catalog`);
 else pass(`bookshelf shows ${n} curated titles`);
 
+/* ----------------------------------------------------------------- deploy */
+
+head('Deploy config');
+
+// The failure this guards against: without a committed wrangler.jsonc,
+// `wrangler deploy` writes its own with `"directory": "."` and tries to upload
+// the entire repo as site assets — including the node_modules it installed for
+// itself. node_modules/workerd/bin/workerd is 122 MiB against a 25 MiB per-asset
+// ceiling, and the deploy dies. Scoping assets to ./public also keeps tools/,
+// data/, and the internal .md docs off the public internet.
+const mDeploy = mark();
+
+if (!(await exists('wrangler.jsonc'))) {
+  fail('wrangler.jsonc missing — wrangler will generate one with directory "." and try to deploy node_modules');
+} else {
+  const wr = (await read('wrangler.jsonc')).replace(/^\s*\/\/.*$/gm, '');
+  let cfg = null;
+  try { cfg = JSON.parse(wr); }
+  catch (e) { fail(`wrangler.jsonc does not parse once comments are stripped: ${e.message}`); }
+
+  if (cfg) {
+    const dir = cfg.assets?.directory;
+    if (dir !== `./${PUBLIC}`)
+      fail(`wrangler.jsonc assets.directory is "${dir}", expected "./${PUBLIC}" — "." uploads node_modules and the internal docs`);
+    if (cfg.assets?.html_handling !== 'drop-trailing-slash')
+      fail(`wrangler.jsonc html_handling is "${cfg.assets?.html_handling}", expected "drop-trailing-slash" to match the canonicals and sitemap`);
+    if (cfg.assets?.not_found_handling !== '404-page')
+      warn('wrangler.jsonc not_found_handling is not "404-page" — unknown paths get a bare Cloudflare error');
+    if (cfg.main)
+      warn('wrangler.jsonc declares a "main" Worker script; this site is assets-only');
+  }
+}
+
+if (!(await exists(pub('404.html')))) fail('public/404.html missing — not_found_handling has nothing to serve');
+
+// Nothing that isn't meant to be public may sit inside public/.
+const { readdir } = await import('node:fs/promises');
+const leaked = [];
+async function walkPublic(dir) {
+  for (const e of await readdir(join(ROOT, dir), { withFileTypes: true })) {
+    const rel = `${dir}/${e.name}`;
+    if (e.isDirectory()) { if (e.name !== 'node_modules') await walkPublic(rel); }
+    else if (/\.(md|mjs|log)$/.test(e.name) || e.name === 'package.json') leaked.push(rel);
+  }
+}
+await walkPublic(PUBLIC);
+if (leaked.length) fail(`these would be publicly served: ${leaked.join(', ')} — move them out of ${PUBLIC}/`);
+
+for (const d of ['tools', 'data'])
+  if (await exists(pub(d))) fail(`${PUBLIC}/${d} exists — build tooling and source data must stay outside the deployed directory`);
+
+passIf(mDeploy, `deploy config sound — assets scoped to ./${PUBLIC}, tooling and docs excluded`);
+
+
 /* ----------------------------------------------------------- launch blockers */
 
 head('Pre-launch blockers');
@@ -340,13 +399,13 @@ else if (/formspree\.io\/f\/[a-z0-9]{6,}/i.test(connect?.html || ''))
   pass('Formspree endpoint configured — send one live test submission before announcing');
 else fail('Formspree endpoint missing or malformed');
 
-const css = await read('assets/css/site.css');
+const css = await read(pub('assets/css/site.css'));
 if (/--portrait:\s*url\("\/alex-drost\.jpg"\)/.test(css)) pass('portrait points at the canonical headshot');
 else fail('--portrait in site.css does not point at /alex-drost.jpg');
 
 let fontsOk = true;
 for (const f of ['assets/fonts/fraunces-400.woff2', 'assets/fonts/fraunces-600.woff2'])
-  if (!(await exists(f))) { fail(`self-hosted font missing: ${f}`); fontsOk = false; }
+  if (!(await exists(pub(f)))) { fail(`self-hosted font missing: ${f}`); fontsOk = false; }
 for (const p of pages)
   if (/fonts\.(googleapis|gstatic)\.com/.test(p.html)) {
     fail(`${p.path} — still loads fonts from Google; they are self-hosted now`); fontsOk = false;

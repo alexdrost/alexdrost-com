@@ -6,8 +6,9 @@
  *   node tools/build.mjs --sync    same, but first verify every highlight against
  *                                  the live catalog at bookshelf.drost.us/books.json
  *
- * There is NO framework and NO build command on Cloudflare Pages. This script
- * runs locally and its output is committed. It exists for exactly two reasons:
+ * There is NO framework and NO build step on Cloudflare. This script runs
+ * LOCALLY and its output is committed — Cloudflare just serves ./public as
+ * static assets. It exists for exactly two reasons:
  *
  *   1. The Bookshelf highlights stay data-driven (data/highlights.json) and can
  *      be fed from the upstream catalog rather than hand-maintained in HTML.
@@ -23,6 +24,9 @@ import { dirname, join } from 'node:path';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const SYNC = process.argv.includes('--sync');
+
+const PUBLIC = 'public';
+const pub = (p) => join(PUBLIC, p);
 
 const read = async (p) => readFile(join(ROOT, p), 'utf8');
 const readJson = async (p) => JSON.parse(await read(p));
@@ -108,7 +112,7 @@ async function buildBookshelf() {
 
   const block = `      <ul class="books">\n${items}\n      </ul>`;
 
-  const file = 'bookshelf.html';
+  const file = pub('bookshelf.html');
   const html = await read(file);
   const re =
     /(<!-- HIGHLIGHTS:START[\s\S]*?-->)[\s\S]*?(<!-- HIGHLIGHTS:END -->)/;
@@ -151,12 +155,12 @@ async function buildSchema(site) {
     const script =
       `  <script type="application/ld+json">\n  ${json}\n  </script>`;
 
-    const html = await read(route.file);
+    const html = await read(pub(route.file));
     const re = /(<!-- SCHEMA:START[\s\S]*?-->)[\s\S]*?(<!-- SCHEMA:END -->)/;
     if (!re.test(html)) throw new Error(`SCHEMA markers not found in ${route.file}`);
 
     await writeFile(
-      join(ROOT, route.file),
+      join(ROOT, pub(route.file)),
       html.replace(re, `$1\n${script}\n  $2`)
     );
   }
@@ -184,7 +188,7 @@ ${urls}
 </urlset>
 `;
 
-  await writeFile(join(ROOT, 'sitemap.xml'), xml);
+  await writeFile(join(ROOT, pub('sitemap.xml')), xml);
   ok(`sitemap.xml — ${site.routes.length} routes`);
 
   if (site.phaseB?.length) {
