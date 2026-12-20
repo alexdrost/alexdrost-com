@@ -18,7 +18,8 @@
 <meta name="twitter:card" content="summary">
 <meta name="twitter:image" content="https://alexdrost.com/alex-drost.jpg">
 
-<link rel="preload" href="/assets/fonts/fraunces-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/instrument-serif-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/inter-tight-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/css/site.css">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 
@@ -46,6 +47,7 @@
     ],
     "sameAs": [
       "https://alexdrost.com",
+      "https://drost.group",
       "https://drost.us",
       "https://alex.drost.us",
       "https://bookshelf.drost.us",
@@ -61,93 +63,173 @@
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
-<header class="masthead">
-  <div class="wrap masthead__inner">
-    <a class="wordmark" href="/">Alex Drost</a>
-    <nav class="nav" aria-label="Primary">
-      <a href="/" aria-current="page">Home</a>
-      <a href="/about">About</a>
-      <a href="/bookshelf">Bookshelf</a>
-      <a href="/connect">Connect</a>
-    </nav>
-  </div>
-</header>
+<div class="frame">
 
-<main id="main">
+  <header class="top">
+    <div class="inner">
+      <a class="mark" href="/">ALEX DROST<span class="dot"> ●</span></a>
+      <nav class="nav" aria-label="Primary">
+        <a href="/" aria-current="page">Index</a>
+        <a href="/about">About</a>
+        <a href="/bookshelf">Reading</a>
+        <a href="/connect">Connect</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
 
   <section class="hero">
-    <div class="wrap wrap--wide">
-      <div class="hero__grid">
-        <div>
-          <h1>Alex Drost</h1>
-          <p class="lede">I help professional service firms turn strategy into something that actually happens.</p>
+    <div class="row row--aside">
+      <div class="rail"><span class="lab"><span class="n">§</span> 00</span></div>
+      <div>
+        <h1>Alex<em>Drost</em></h1>
+        <p class="claim">I help professional service firms turn strategy into <span class="hl">something that actually happens</span>.</p>
+      </div>
+      <div class="aside">
+        <!-- PORTRAIT: placeholder hatch. Drop the real file at
+             public/alex-drost.jpg, set --portrait in site.css, and remove
+             the portrait--tbd class here and on /about. -->
+        <div class="portrait portrait--tbd" role="img" aria-label="Portrait of Alex Drost"></div>
+        <div class="portrait-cap">
+          <span class="lab">Advisor &amp; speaker</span>
+          <span class="lab">CPA</span>
         </div>
-        <div class="portrait" role="img" aria-label="Portrait of Alex Drost"></div>
+        <dl class="now">
+          <dt class="lab"><span class="n">→</span> Currently</dt>
+          <dd>Advising middle-market firms on the stretch between the plan and the work.</dd>
+          <dd>Recording <b>Branch Out</b>, past a hundred episodes.</dd>
+          <dd>Keeping the <b>bookshelf</b> — every book read, mapped by the threads between them.</dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="norule" style="padding-top:0">
+    <div class="row">
+      <div class="rail"><span class="lab">On record</span></div>
+      <div class="record">
+        <div class="fig"><b>15</b><span class="lab">Years in M&amp;A and private capital markets</span></div>
+        <div class="fig"><b>100<sup>+</sup></b><span class="lab">Branch Out episodes recorded</span></div>
+        <div class="fig"><b>300<sup>+</sup></b><span class="lab">Books read, catalogued and cross-linked</span></div>
+        <div class="fig"><b>18</b><span class="lab">Talks given, 2021&ndash;2025</span></div>
       </div>
     </div>
   </section>
 
   <section>
-    <div class="wrap">
+    <div class="row">
+      <div class="rail"><span class="lab"><span class="n">§</span> 01 &nbsp;Who</span></div>
       <div class="prose">
         <p>I'm Alex Drost — an advisor, speaker, and CPA based in Detroit. I spend most of my time with middle-market professional service firms, working on the gap between a plan on paper and a plan that gets executed. I also host a podcast, read constantly, and build things for the fun of it.</p>
+        <p>Most advisors work inside one layer: the business model, or the strategy, or the execution. The interesting work is at the seam where they meet — usually in the unglamorous stretch after everyone has agreed to the plan and before anything has changed.</p>
       </div>
     </div>
   </section>
 
   <section>
-    <div class="wrap wrap--wide">
-      <p class="eyebrow">What I do</p>
-      <div class="trio">
-        <div>
+    <div class="row">
+      <div class="rail"><span class="lab"><span class="n">§</span> 02 &nbsp;Practice</span></div>
+      <div>
+        <div class="entry">
           <h3>Advising</h3>
-          <p>I work with middle-market professional service firms, usually on the unglamorous part — the stretch after everyone has agreed to the strategy and before anything has changed. Sequencing, ownership, incentives, and the honest conversation about capacity.</p>
+          <p>Sequencing, ownership, incentives, and the honest conversation about capacity. The work that decides whether a strategy survives contact with the week it's supposed to start.</p>
+          <p class="meta lab">Middle-market professional services</p>
         </div>
-        <div>
+        <div class="entry">
           <h3>Speaking</h3>
           <p>I talk to firm leaders and professional audiences about the same things I advise on: growth, business development, and why execution stalls. Tell me the room and what you want people to leave with, and I'll tell you whether I'm the right fit.</p>
+          <p class="meta lab">MICPA &middot; AAM Summit &middot; BDO Alliance &middot; LEA &middot; ACG</p>
         </div>
-        <div>
-          <h3>Writing</h3>
-          <p>I built <a href="https://thebusinessofaccounting.com">The Business of Accounting</a>, an interactive field guide to how CPA firms actually make money, who decides what, and where the margin really comes from.</p>
+        <div class="entry">
+          <h3>Writing &amp; building</h3>
+          <p>I built <a href="https://thebusinessofaccounting.com">The Business of Accounting</a>, an interactive field guide to how CPA firms actually make money, who decides what, and where the margin really comes from. Most of what I build starts as something I wanted to exist.</p>
+          <p class="meta lab">thebusinessofaccounting.com &middot; vibe.drost.us</p>
         </div>
       </div>
     </div>
   </section>
 
   <section>
-    <div class="wrap">
-      <div class="callout">
-        <p>I read constantly and keep track of all of it. <a href="/bookshelf">A few of the books that stuck</a> — and why.</p>
+    <div class="row">
+      <div class="rail"><span class="lab"><span class="n">§</span> 03 &nbsp;Reading</span></div>
+      <div>
+        <div class="wrapx">
+          <!-- TEASER:START — generated from data/highlights.json by tools/build.mjs. -->
+        <table class="ledger">
+          <thead>
+            <tr><th></th><th>Title</th><th>Author</th><th>Why it stuck</th><th style="text-align:right">Pub.</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="idx">001</td>
+              <td class="ttl ttl--nw">How Clients Buy</td>
+              <td class="who">McMakin &amp; Fletcher</td>
+              <td class="note">Built from interviews with hundreds of actual buyers instead of from theory, which is why it's the rare business development book that survives contact with a real firm.</td>
+              <td class="yr">2018</td>
+            </tr>
+            <tr>
+              <td class="idx">002</td>
+              <td class="ttl ttl--nw">The Snowball System</td>
+              <td class="who">Mo Bunnell</td>
+              <td class="note">Business development is a process you can learn, not a personality you either have or you don't. If you've ever heard a partner say “I'm just not a rainmaker,” hand them this.</td>
+              <td class="yr">2018</td>
+            </tr>
+            <tr>
+              <td class="idx">003</td>
+              <td class="ttl ttl--nw">The 12 Week Year</td>
+              <td class="who">Moran &amp; Lennington</td>
+              <td class="note">Annual planning fails because twelve months is long enough to procrastinate for eleven of them. I've watched the shorter cadence change how teams operate.</td>
+              <td class="yr">2013</td>
+            </tr>
+            <tr>
+              <td class="idx">004</td>
+              <td class="ttl ttl--nw">Competitive Strategy</td>
+              <td class="who">Michael E. Porter</td>
+              <td class="note">Still the cleanest structural way to look at an industry, forty-odd years on. A lot of what gets sold as strategy today is a diluted version of what's already in here.</td>
+              <td class="yr">1980</td>
+            </tr>
+          </tbody>
+        </table>
+        <!-- TEASER:END -->
+        </div>
+        <a class="more" href="/bookshelf">Ten that stuck, and the full catalogue <span aria-hidden="true">&rarr;</span></a>
       </div>
     </div>
   </section>
 
   <section>
-    <div class="wrap">
-      <p class="eyebrow">Elsewhere</p>
-      <ul class="links">
-        <li><a href="https://connection.builders">Connection Builders</a> <span>The community I founded and run</span></li>
-        <li><a href="https://connection.builders/podcast">Branch Out</a> <span>100+ conversations, archived</span></li>
-        <li><a href="https://www.linkedin.com/in/adrost/">LinkedIn</a> <span>Professional profile</span></li>
-      </ul>
+    <div class="row">
+      <div class="rail"><span class="lab"><span class="n">§</span> 04 &nbsp;Elsewhere</span></div>
+      <div class="wrapx">
+        <table class="ledger">
+          <tbody>
+            <tr><td class="ttl ttl--nw"><a href="https://connection.builders">Connection Builders</a></td><td class="note">The community I founded and run</td><td class="yr">connection.builders</td></tr>
+            <tr><td class="ttl ttl--nw"><a href="https://drost.group">Drost Group</a></td><td class="note">Advisory for middle-market professional service firms</td><td class="yr">drost.group</td></tr>
+            <tr><td class="ttl ttl--nw"><a href="https://connection.builders/podcast">Branch Out</a></td><td class="note">100+ conversations on how leaders actually build</td><td class="yr">podcast</td></tr>
+            <tr><td class="ttl ttl--nw"><a href="https://bookshelf.drost.us">Bookshelf</a></td><td class="note">Everything I've read, mapped by the threads between it</td><td class="yr">bookshelf.drost.us</td></tr>
+            <tr><td class="ttl ttl--nw"><a href="https://www.linkedin.com/in/adrost/">LinkedIn</a></td><td class="note">Professional profile</td><td class="yr">/in/adrost</td></tr>
+          </tbody>
+        </table>
+      </div>
     </div>
   </section>
 
-</main>
+  </main>
 
-<footer class="foot">
-  <div class="wrap foot__inner">
-    <nav aria-label="Footer">
-      <a href="/">Home</a>
-      <a href="/about">About</a>
-      <a href="/bookshelf">Bookshelf</a>
-      <a href="/connect">Connect</a>
-    </nav>
-    <p>© <span id="yr">2026</span> Alex Drost</p>
-  </div>
-</footer>
+  <footer class="foot">
+    <div class="inner">
+      <nav aria-label="Footer">
+        <a class="lab" href="/">Index</a>
+        <a class="lab" href="/about">About</a>
+        <a class="lab" href="/bookshelf">Reading</a>
+        <a class="lab" href="/connect">Connect</a>
+      </nav>
+      <span class="lab">© <span id="yr">2026</span> Alex Drost</span>
+    </div>
+  </footer>
 
+</div>
 <script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
 </body>
 </html>

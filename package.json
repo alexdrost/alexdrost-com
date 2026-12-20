@@ -1,7 +1,7 @@
 {
   "name": "alexdrost-com",
   "private": true,
-  "version": "1.0.0",
+  "version": "2.0.0",
   "description": "alexdrost.com — static personal site served from ./public by Cloudflare Workers Static Assets.",
   "type": "module",
   "engines": { "node": ">=18" },
@@ -15,7 +15,5 @@
     "deploy": "wrangler deploy",
     "preview": "wrangler dev"
   },
-  "devDependencies": {
-    "wrangler": "^4.118.0"
-  }
+  "devDependencies": { "wrangler": "^4.118.0" }
 }

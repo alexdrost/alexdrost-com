@@ -18,7 +18,8 @@
 <meta name="twitter:card" content="summary">
 <meta name="twitter:image" content="https://alexdrost.com/alex-drost.jpg">
 
-<link rel="preload" href="/assets/fonts/fraunces-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/instrument-serif-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/inter-tight-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/css/site.css">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 
@@ -52,6 +53,7 @@
     ],
     "sameAs": [
       "https://alexdrost.com",
+      "https://drost.group",
       "https://drost.us",
       "https://alex.drost.us",
       "https://bookshelf.drost.us",
@@ -67,57 +69,63 @@
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
-<header class="masthead">
-  <div class="wrap masthead__inner">
-    <a class="wordmark" href="/">Alex Drost</a>
-    <nav class="nav" aria-label="Primary">
-      <a href="/">Home</a>
-      <a href="/about">About</a>
-      <a href="/bookshelf">Bookshelf</a>
-      <a href="/connect" aria-current="page">Connect</a>
-    </nav>
-  </div>
-</header>
+<div class="frame">
 
-<main id="main">
+  <header class="top">
+    <div class="inner">
+      <a class="mark" href="/">ALEX DROST<span class="dot"> ●</span></a>
+      <nav class="nav" aria-label="Primary">
+        <a href="/">Index</a>
+        <a href="/about">About</a>
+        <a href="/bookshelf">Reading</a>
+        <a href="/connect" aria-current="page">Connect</a>
+      </nav>
+    </div>
+  </header>
 
-  <section class="hero">
-    <div class="wrap">
-      <p class="eyebrow">Connect</p>
-      <h1>Get in touch</h1>
-      <div class="prose">
-        <p class="lede">If you're working on something where strategy and execution aren't lining up — or you're looking for a speaker who'll say something useful — get in touch.</p>
+  <main id="main">
+
+  <section class="hero hero--page">
+    <div class="row">
+      <div class="rail"><span class="lab"><span class="n">§</span> 00 &nbsp;Connect</span></div>
+      <div>
+        <h1>Get in<em>touch</em></h1>
+        <p class="claim">If you're working on something where strategy and execution aren't lining up — or you're looking for a speaker who'll say something useful — <span class="hl">get in touch</span>.</p>
       </div>
     </div>
   </section>
 
   <section>
-    <div class="wrap">
-      <!-- FORMSPREE:START — live endpoint. Send one real test submission and
-           confirm it in the Formspree dashboard before announcing the site. -->
-      <form class="form" action="https://formspree.io/f/xpqgqryq" method="POST">
-        <div class="field">
-          <label for="name">Name</label>
-          <input id="name" type="text" name="name" autocomplete="name" required>
-        </div>
-        <div class="field">
-          <label for="email">Email</label>
-          <input id="email" type="email" name="email" autocomplete="email" required>
-        </div>
-        <div class="field">
-          <label for="message">What's on your mind?</label>
-          <textarea id="message" name="message" required></textarea>
-        </div>
-        <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
-        <input type="hidden" name="_subject" value="alexdrost.com — new inquiry">
-        <button class="btn" type="submit">Send</button>
-      </form>
-      <!-- FORMSPREE:END -->
+    <div class="row">
+      <div class="rail"><span class="lab"><span class="n">§</span> 01 &nbsp;Write</span></div>
+      <div>
+        <!-- FORMSPREE:START — live endpoint. Send one real test submission and
+             confirm it in the Formspree dashboard before announcing the site. -->
+        <form class="form" action="https://formspree.io/f/xpqgqryq" method="POST">
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" type="text" name="name" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" type="email" name="email" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="message">What's on your mind?</label>
+            <textarea id="message" name="message" required></textarea>
+          </div>
+          <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <input type="hidden" name="_subject" value="alexdrost.com — new inquiry">
+          <button class="btn" type="submit">Send</button>
+        </form>
+        <!-- FORMSPREE:END -->
+      </div>
     </div>
   </section>
 
   <section>
-    <div class="wrap">
+    <div class="row">
+      <div class="rail"><span class="lab"><span class="n">§</span> 02 &nbsp;Or</span></div>
       <div class="prose">
         <p>Speaking and advisory inquiries are both welcome here — so is anything that doesn't fit neatly into either. Based in Detroit, Michigan.</p>
         <p>If a form isn't your thing, <a href="https://www.linkedin.com/in/adrost/">LinkedIn</a> works just as well.</p>
@@ -125,20 +133,21 @@
     </div>
   </section>
 
-</main>
+  </main>
 
-<footer class="foot">
-  <div class="wrap foot__inner">
-    <nav aria-label="Footer">
-      <a href="/">Home</a>
-      <a href="/about">About</a>
-      <a href="/bookshelf">Bookshelf</a>
-      <a href="/connect">Connect</a>
-    </nav>
-    <p>© <span id="yr">2026</span> Alex Drost</p>
-  </div>
-</footer>
+  <footer class="foot">
+    <div class="inner">
+      <nav aria-label="Footer">
+        <a class="lab" href="/">Index</a>
+        <a class="lab" href="/about">About</a>
+        <a class="lab" href="/bookshelf">Reading</a>
+        <a class="lab" href="/connect">Connect</a>
+      </nav>
+      <span class="lab">© <span id="yr">2026</span> Alex Drost</span>
+    </div>
+  </footer>
 
+</div>
 <script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
 </body>
 </html>

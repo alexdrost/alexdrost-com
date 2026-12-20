@@ -10,8 +10,8 @@
     { "path": "/connect",   "file": "connect.html",   "title": "Contact Alex Drost | Speaking & Advisory Inquiries" }
   ],
   "phaseB": [
-    { "path": "/thoughts",  "title": "Thoughts | Alex Drost",  "shipsWhen": "2 pieces written" },
-    { "path": "/speaking",  "title": "Speaking | Alex Drost",  "shipsWhen": "Real topics + real venues supplied" },
+    { "path": "/speaking",  "title": "Speaking | Alex Drost",  "shipsWhen": "Four topic descriptions supplied — topics and venues are already in hand" },
+    { "path": "/thoughts",  "title": "Thoughts | Alex Drost",  "shipsWhen": "2 written pieces" },
     { "path": "/[tbd]",     "title": "TBD",                    "shipsWhen": "Page name + contents decided (recommendation: “Off the Clock”)" }
   ]
 }
