@@ -66,7 +66,7 @@
 
   /* The canonical portfolio headshot. Swap the placeholder for the real
      file and every page updates. See DESIGN.md → Portrait. */
-  --portrait:none;
+  --portrait:url("/alex-drost.jpg");
 
   --rail:9.5rem;
   --gut:clamp(1.25rem,4vw,3rem);

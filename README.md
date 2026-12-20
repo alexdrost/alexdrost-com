@@ -36,6 +36,7 @@ public/                              ← the deployed directory, and nothing els
 data/site.json                       Routes → sitemap.xml
 data/schema.json                     Canonical Person block → JSON-LD on every page
 data/highlights.json                 Bookshelf highlights → tables on / and /bookshelf
+data/episodes.json                   Branch Out archive → tables on /podcast
 
 tools/build.mjs                      Regenerates all three
 tools/qa.mjs                         Automated QA
@@ -94,13 +95,16 @@ highlights out of the served markup, which is the entire SEO point of the page.
 
 ## Phase status
 
-| Page | Route | Phase | Blocked on |
+| Page | Route | Status | Notes |
 |---|---|---|---|
-| Home | `/` | **A** | — |
-| About | `/about` | **A** | — |
-| Bookshelf | `/bookshelf` | **A** | highlight sign-off |
-| Connect | `/connect` | **A** | — |
-| Not found | `/404` | **A** | — |
-| Speaking | `/speaking` | B | **unblocked** — four topic descriptions |
+| Home | `/` | **live** | — |
+| About | `/about` | **live** | Credentials per Notion rev. 2026-11-08 |
+| Advising | `/advising` | **live** | Draft copy — Alex to rewrite in his words |
+| Built | `/built` | **live** | Fed from vibe.drost.us |
+| Podcast | `/podcast` | **live** | Archive generated from `data/episodes.json` |
+| Talks | `/talks` | **live** | A record, not a booking page — Alex isn't pursuing speaking |
+| Bookshelf | `/bookshelf` | **live** | highlight sign-off |
+| Connect | `/connect` | **live** | — |
+| Not found | `/404` | **live** | — |
 | Thoughts | `/thoughts` | B | 2 written pieces |
 | Off the Clock | TBD | B | name + contents |

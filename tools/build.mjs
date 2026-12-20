@@ -126,6 +126,46 @@ async function buildBookshelf() {
 }
 
 /* -------------------------------------------------------------------------- */
+/* 1b. Branch Out archive                                                      */
+/* -------------------------------------------------------------------------- */
+
+const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+const month = (d) => `${MONTHS[Number(d.slice(5, 7)) - 1]} ${d.slice(0, 4)}`;
+
+const episodeTable = (eps, numberFrom) => `        <table class="ledger">
+          <thead>
+            <tr><th></th><th>Episode</th><th>Guest</th><th style="text-align:right">Aired</th></tr>
+          </thead>
+          <tbody>
+${eps
+  .map(
+    (e, i) => `            <tr>
+              <td class="idx">${String(numberFrom(e, i)).padStart(3, '0')}</td>
+              <td class="ttl">${esc(e.title)}</td>
+              <td class="who">${esc(e.guest)}</td>
+              <td class="yr">${month(e.date)}</td>
+            </tr>`
+  )
+  .join('\n')}
+          </tbody>
+        </table>`;
+
+async function buildPodcast() {
+  const data = await readJson('data/episodes.json');
+  const eps = data.episodes ?? [];
+  // Episode numbers run oldest-first, so #001 is the first interview.
+  const num = new Map([...eps].reverse().map((e, i) => [e, i + 1]));
+  const featured = (data.featured ?? []).map((t) => {
+    const e = eps.find((x) => x.title === t);
+    if (!e) throw new Error(`featured episode "${t}" is not in data/episodes.json`);
+    return e;
+  });
+  await inject(pub('podcast.html'), 'FEATURED', episodeTable(featured, (e) => num.get(e)));
+  await inject(pub('podcast.html'), 'ARCHIVE', episodeTable(eps, (e) => num.get(e)));
+  ok(`podcast — ${featured.length} featured, ${eps.length} in the archive`);
+}
+
+/* -------------------------------------------------------------------------- */
 /* 2. JSON-LD                                                                  */
 /* -------------------------------------------------------------------------- */
 
@@ -189,6 +229,7 @@ async function buildSitemap(site) {
 console.log(`\nbuild${SYNC ? ' --sync' : ''}\n`);
 const site = await readJson('data/site.json');
 await buildBookshelf();
+await buildPodcast();
 await buildSchema(site);
 await buildSitemap(site);
 console.log('\ndone. run `node tools/qa.mjs` before committing.\n');

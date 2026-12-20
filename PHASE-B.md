@@ -28,39 +28,13 @@ Step 4 is the one people skip. QA fails the build if you do.
 
 ---
 
-## Speaking — `/speaking` · **UNBLOCKED, build this next**
+## Speaking — shipped as `/talks`
 
-**Ships when:** you approve four topic descriptions. That's the only gap.
-
-The Notion credential note supplies both halves the handoff was waiting on.
-
-**Venues — real, named, logged.** 18 engagements 2021–2025 plus a 90-minute AAM
-Summit 2026 workshop: MICPA (×5), AAM Summit, AAM Growth Council, AAM High
-Webinar, ACG Boston Accelerator (×2), BDO Alliance, LEA, Rehmann, Schneider
-Downs, AON, Winning Ways MPB.
-
-**Topics — four recurring.**
-
-- Private equity's impact on the accounting profession
-- Making the business case for growth
-- Business development and intentional networking
-- Standing out as a thought leader
-
-That's 4 topics and 12 named organizations — past the handoff's bar of "3–5
-topics, each with a short description" and "venues and audiences spoken to."
-
-**What's needed from you:** a short description for each of the four — what the
-room actually gets, in your words. The topic *names* are locked; the descriptions
-are the one thing that would otherwise have to be invented, and inventing them is
-exactly what the handoff forbids.
-
-**Design note:** this page is a natural ledger. A venue log — organisation, year,
-format — is exactly what `.ledger` is for, and it would be the strongest
-credibility artifact on the site. Lead with named organizations, not "18
-engagements."
-
-**When it ships, delete the interim Speaking section on `/about`.** It exists
-only to hold the position; running both splits the signal.
+Built as a record of the 18 engagements and four topics, with no booking
+prompt: per the Notion credential note (2026-11-08), Alex is not pursuing
+speaking and "Speaker" is out of every title. Topic descriptions are still
+open; the page lists topic names only rather than invent them. The interim
+Speaking block on `/about` is gone.
 
 ---
 
@@ -103,25 +77,16 @@ and the vibe-coding projects, and it's the page where personality is the point.
 
 ## Also outstanding (not a page)
 
-**The portrait.** Currently a placeholder hatch. See DESIGN.md → Portrait — it's
-a three-line change once the file exists.
+**The portrait.** Installed — the canonical headshot at `/alex-drost.jpg`.
 
-**Two credentials held back pending confirmation.** Both flagged in the Notion
-note, neither on the site:
+**Credentials once held back are now confirmed** in the Notion note and on
+`/about`: Great Lakes Capital Connection (Executive Committee, 2019–2025) and
+MICPA Emerging Leader (2018).
 
-- **Great Lakes Capital Connection** — Board vs. Executive Committee wording and
-  dates. Omitted entirely until settled.
-- **MICPA Emerging Leader year** — listed *without* a year rather than with an
-  unconfirmed 2018.
+**The ~$1B transaction figure.** Confirmed in the Notion note (Aug 2026) and
+now on `/` and `/about` as "nearly $1 billion" in transactions led.
 
-**The ~$1B transaction figure.** The note holds it pending verification and so
-does the site. If you can confirm it, it's the strongest concrete credential
-available and belongs in the About bio — and in the `.record` strip, where it
-would be the best figure on the page.
-
-**Fix the `businessofaccounting.com` URL in the Notion note.** The canonical
-`sameAs` array there points at a domain that doesn't resolve, and every future
-property build copies it. DEPLOY.md § 4.
+**The `businessofaccounting.com` URL** was corrected in the Notion note on 2026-09-14.
 
 **Keep the "Currently" note current.** It's in the hero aside on `/`. A stale one
 is worse than none — it's the single most human thing on the site.

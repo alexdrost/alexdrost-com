@@ -31,7 +31,7 @@
     "@type": "Person",
     "@id": "https://alexdrost.com/#person",
     "name": "Alex Drost",
-    "jobTitle": "Advisor & Speaker",
+    "jobTitle": "Strategic Advisor",
     "description": "CPA and advisor who sees the through-line — connecting business models, strategy, and execution.",
     "url": "https://alexdrost.com",
     "image": "https://alexdrost.com/alex-drost.jpg",
@@ -84,7 +84,9 @@
       "https://vibe.drost.us",
       "https://thebusinessofaccounting.com",
       "https://connection.builders",
-      "https://www.linkedin.com/in/adrost/"
+      "https://www.linkedin.com/in/adrost/",
+      "https://podcasts.apple.com/us/podcast/branch-out-a-podcast-from-connection-builders/id1514604832",
+      "https://open.spotify.com/show/6l5HvlkDpw4aRj6FTBjsYE"
     ]
   }
   </script>
@@ -101,6 +103,9 @@
       <nav class="nav" aria-label="Primary">
         <a href="/">Index</a>
         <a href="/about" aria-current="page">About</a>
+        <a href="/advising">Advising</a>
+        <a href="/built">Built</a>
+        <a href="/podcast">Podcast</a>
         <a href="/bookshelf">Reading</a>
         <a href="/connect">Connect</a>
       </nav>
@@ -114,12 +119,12 @@
       <div class="rail"><span class="lab"><span class="n">§</span> 00 &nbsp;About</span></div>
       <div>
         <h1>Alex<em>Drost</em></h1>
-        <p class="claim">Advisor, speaker and CPA. I work the seam where <span class="hl">the numbers and the plan disagree</span>.</p>
+        <p class="claim">Strategic advisor and CPA. I work the seam where <span class="hl">the numbers and the plan disagree</span>.</p>
       </div>
       <div class="aside">
-        <div class="portrait portrait--tbd" role="img" aria-label="Portrait of Alex Drost"></div>
+        <div class="portrait" role="img" aria-label="Portrait of Alex Drost"></div>
         <div class="portrait-cap">
-          <span class="lab">Advisor &amp; speaker</span>
+          <span class="lab">Strategic advisor</span>
           <span class="lab">CPA</span>
         </div>
       </div>
@@ -130,31 +135,22 @@
     <div class="row">
       <div class="rail"><span class="lab"><span class="n">§</span> 01 &nbsp;Bio</span></div>
       <div class="prose prose--lead">
-        <!-- ===================================================================
-             Paragraph 1 is a verbatim-required copy block from the July build
-             handoff. Paragraphs 2–5 draw their FACTS from the Notion credential
-             note ("Drost web portfolio — credential blocks, sameAs array…",
-             rev. 2026-08-01) but are written fresh in first person: this is the
-             narrative property and no prose is reused across the portfolio.
-
-             Sequencing rule observed — the current role (Connection Builders)
-             leads, Cascade Partners reads as background, and Cascade is never
-             the last named role.
-
-             NOT USED, deliberately: the ~$1B total transaction value figure.
-             Notion holds it pending verification; an unverified quantitative
-             claim is worse than no claim.
-             =================================================================== -->
+        <!-- Facts come from the Notion credential note ("Drost web portfolio —
+             credential blocks…", rev. 2026-11-08). Prose is first person and
+             written fresh for this property. Current role leads; Cascade
+             Partners is background and never the last named role. Branch Out
+             is described as an archive ("host of"), never as active. -->
 
         <p>I'm a CPA who ended up spending more time on strategy and operations than on accounting — which turned out to be the useful part. The finance background means I read a business differently than most advisors do. I can see where the numbers and the plan disagree.</p>
 
         <p>I also founded and run <a href="https://connection.builders">Connection Builders</a>, a community built around helping professionals build real relationships.</p>
 
-        <p>Behind that is fifteen years in M&amp;A and private capital markets, including my years as Vice President of middle-market investment banking at Cascade Partners — leading capital raises and buy- and sell-side transactions across professional services, physician practices, multi-site retail, and telecommunications.</p>
+        <p>Behind that is fifteen years in M&amp;A and private capital markets, including my years as Vice President of middle-market investment banking at Cascade Partners — leading capital raises and buy- and sell-side transactions totaling nearly $1 billion, across professional services, physician practices, multi-site retail, and telecommunications.</p>
 
         <p>That's the part that shapes how I read a business now: where value actually gets created, where it leaks, and where the real constraint sits — which is rarely where the org chart suggests. Most advisors work inside one layer, business model or strategy or execution. The interesting work is at the seam where they meet.</p>
 
-        <p>These days that shows up two ways. Advisory work with professional service firms, and speaking — to audiences at the MICPA, the AAM Summit, the BDO Alliance, LEA, and ACG — on private equity's impact on the profession, business development, and making the case for growth. I also host <a href="https://connection.builders/podcast">Branch Out</a>, where I've spent more than a hundred episodes asking people how they actually built what they built.</p>
+        <p>These days that shows up mostly as <a href="/advising">advisory work</a> with professional service firms. I've also <a href="/talks">spoken</a> to audiences at the MICPA, the AAM Summit, the BDO Alliance, LEA, and ACG on private equity's impact on the profession, business development, and making the case for growth.</p>
+        <p>I'm the host of <a href="/podcast">Branch Out</a>, an archive of more than a hundred conversations asking people how they actually built what they built. And I <a href="/built">build software</a> for the fun of it, which turns out to be useful practice for the day job.</p>
       </div>
     </div>
   </section>
@@ -164,8 +160,8 @@
       <div class="rail"><span class="lab">On record</span></div>
       <div class="record">
         <div class="fig"><b>15</b><span class="lab">Years in M&amp;A and private capital markets</span></div>
-        <div class="fig"><b>100<sup>+</sup></b><span class="lab">Branch Out episodes recorded</span></div>
-        <div class="fig"><b>300<sup>+</sup></b><span class="lab">Books read, catalogued and cross-linked</span></div>
+        <div class="fig"><b>$1B</b><span class="lab">Nearly, in capital raises and transactions led</span></div>
+        <div class="fig"><b>112</b><span class="lab">Branch Out conversations, archived</span></div>
         <div class="fig"><b>18</b><span class="lab">Talks given, 2021&ndash;2025</span></div>
       </div>
     </div>
@@ -177,13 +173,7 @@
       <div>
         <!-- Every row here is asserted in the JSON-LD above. The rule runs one
              way only: it appears in this table FIRST, and may then be asserted
-             in schema. Never the reverse — tools/qa.mjs enforces it.
-
-             HELD OUT pending confirmation (see PHASE-B.md):
-             · Great Lakes Capital Connection — Board vs. Executive Committee
-               wording and dates not yet confirmed.
-             · MICPA Emerging Leader year (2018?) — listed without a year
-               rather than with an unconfirmed one. -->
+             in schema. Never the reverse — tools/qa.mjs enforces it. -->
         <div class="wrapx">
           <table class="ledger">
             <thead>
@@ -192,13 +182,14 @@
             <tbody>
               <tr><td class="idx">01</td><td class="ttl ttl--nw">Certified Public Accountant</td><td class="note">State of Michigan. The training underneath everything else — it's why I start with the numbers.</td></tr>
               <tr><td class="idx">02</td><td class="ttl ttl--nw">Managing Principal</td><td class="note">Connection Builders. Working with professionals and firms on growth, relationships, and business development.</td></tr>
-              <tr><td class="idx">03</td><td class="ttl ttl--nw">Host, Branch Out</td><td class="note">More than 100 episodes on how leaders actually think and build.</td></tr>
+              <tr><td class="idx">03</td><td class="ttl ttl--nw">Host, Branch Out</td><td class="note">An archive of 112 conversations on how leaders actually think and build, 2020&ndash;2023.</td></tr>
               <tr><td class="idx">04</td><td class="ttl ttl--nw">Northwood University</td><td class="note">BBA, Accounting &amp; Finance.</td></tr>
               <tr><td class="idx">05</td><td class="ttl ttl--nw">Walsh College</td><td class="note">M.S.F., Corporate Finance.</td></tr>
-              <tr><td class="idx">06</td><td class="ttl ttl--nw">Association for Corporate Growth</td><td class="note">Board member; contributor to a national dealmaker event.</td></tr>
-              <tr><td class="idx">07</td><td class="ttl ttl--nw">Association for Accounting Growth</td><td class="note">Board of Directors; Business Development Advisory Committee.</td></tr>
-              <tr><td class="idx">08</td><td class="ttl ttl--nw">MICPA Emerging Leader</td><td class="note">Michigan Association of CPAs.</td></tr>
-              <tr><td class="idx">09</td><td class="ttl ttl--nw">Based in Detroit</td><td class="note">Michigan. Working with middle-market firms here and well beyond it.</td></tr>
+              <tr><td class="idx">06</td><td class="ttl ttl--nw">Association for Corporate Growth</td><td class="note">Board member.</td></tr>
+              <tr><td class="idx">07</td><td class="ttl ttl--nw">Great Lakes Capital Connection</td><td class="note">Executive Committee, 2019&ndash;2025.</td></tr>
+              <tr><td class="idx">08</td><td class="ttl ttl--nw">Association for Accounting Growth</td><td class="note">Board of Directors, 2024&ndash;present; Business Development Advisory Committee.</td></tr>
+              <tr><td class="idx">09</td><td class="ttl ttl--nw">MICPA Emerging Leader</td><td class="note">Michigan Association of CPAs, 2018.</td></tr>
+              <tr><td class="idx">10</td><td class="ttl ttl--nw">Based in Detroit</td><td class="note">Michigan. Working with middle-market firms here and well beyond it.</td></tr>
             </tbody>
           </table>
         </div>
@@ -206,33 +197,17 @@
     </div>
   </section>
 
-  <section>
-    <div class="row">
-      <div class="rail"><span class="lab"><span class="n">§</span> 03 &nbsp;Speaking</span></div>
-      <div>
-        <!-- INTERIM. Holds the speaking position on /about until the dedicated
-             /speaking page ships. The Notion note now supplies real topics AND
-             real venues, so that page is unblocked — see PHASE-B.md. Delete
-             this whole section the day /speaking goes live; do not run both. -->
-        <div class="prose">
-          <p>I speak regularly to accounting and advisory audiences on private equity's impact on the profession, business development and intentional networking, and how to build the internal case for growth.</p>
-        </div>
-        <p class="lab" style="margin:1.1rem 0 0">MICPA &middot; AAM Summit &middot; AAM Growth Council &middot; BDO Alliance &middot; LEA &middot; ACG Boston Accelerator &middot; Rehmann &middot; Schneider Downs</p>
-        <a class="more" href="/connect">Tell me about the room <span aria-hidden="true">&rarr;</span></a>
-      </div>
-    </div>
-  </section>
 
   <section>
     <div class="row">
-      <div class="rail"><span class="lab"><span class="n">§</span> 04 &nbsp;Elsewhere</span></div>
+      <div class="rail"><span class="lab"><span class="n">§</span> 03 &nbsp;Elsewhere</span></div>
       <div class="wrapx">
         <table class="ledger">
           <tbody>
             <tr><td class="ttl ttl--nw"><a href="https://drost.us">drost.us</a></td><td class="note">Everything I'm involved in, in one place</td><td class="yr">drost.us</td></tr>
             <tr><td class="ttl ttl--nw"><a href="https://connection.builders">Connection Builders</a></td><td class="note">The community I founded and run</td><td class="yr">connection.builders</td></tr>
             <tr><td class="ttl ttl--nw"><a href="https://drost.group">Drost Group</a></td><td class="note">Advisory for middle-market professional service firms</td><td class="yr">drost.group</td></tr>
-            <tr><td class="ttl ttl--nw"><a href="https://connection.builders/podcast">Branch Out</a></td><td class="note">100+ conversations, archived</td><td class="yr">podcast</td></tr>
+            <tr><td class="ttl ttl--nw"><a href="/podcast">Branch Out</a></td><td class="note">112 conversations, archived</td><td class="yr">/podcast</td></tr>
             <tr><td class="ttl ttl--nw"><a href="https://bookshelf.drost.us">Bookshelf</a></td><td class="note">Everything I've read, mapped by the threads between it</td><td class="yr">bookshelf.drost.us</td></tr>
             <tr><td class="ttl ttl--nw"><a href="https://thebusinessofaccounting.com">The Business of Accounting</a></td><td class="note">An interactive field guide to how CPA firms work</td><td class="yr">thebusinessofaccounting.com</td></tr>
             <tr><td class="ttl ttl--nw"><a href="https://vibe.drost.us">Vibe</a></td><td class="note">Things I've built for the fun of it</td><td class="yr">vibe.drost.us</td></tr>
@@ -250,8 +225,12 @@
       <nav aria-label="Footer">
         <a class="lab" href="/">Index</a>
         <a class="lab" href="/about">About</a>
+        <a class="lab" href="/advising">Advising</a>
+        <a class="lab" href="/built">Built</a>
+        <a class="lab" href="/podcast">Podcast</a>
         <a class="lab" href="/bookshelf">Reading</a>
         <a class="lab" href="/connect">Connect</a>
+        <a class="lab" href="/talks">Talks</a>
       </nav>
       <span class="lab">© <span id="yr">2026</span> Alex Drost</span>
     </div>

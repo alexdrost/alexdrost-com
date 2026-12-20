@@ -1,0 +1,692 @@
+{
+  "_comment": "Branch Out episode archive. Source: Apple Podcasts lookup API for show id 1514604832, pulled 2026-12-20 (112 episodes, 2020-06 to 2023-09; the 2-minute trailer is excluded). tools/build.mjs renders the archive ledger on /podcast from this file. `featured` is Claude's first-pass pick for the 'start here' list, chosen for fit with the advising themes (growth, PE, M&A, business development) — Alex to swap freely.",
+  "status": "DRAFT — featured picks not yet signed off",
+  "show": {
+    "apple": "https://podcasts.apple.com/us/podcast/branch-out-a-podcast-from-connection-builders/id1514604832",
+    "spotify": "https://open.spotify.com/show/6l5HvlkDpw4aRj6FTBjsYE"
+  },
+  "featured": [
+    "Strategic Growth for Professional Services Firms",
+    "Firm Leaders, What's on Your List?",
+    "Cracking the Code to M&A Growth",
+    "The Future of How Clients Buy",
+    "The Human Capital Challenges of M&A",
+    "Successful Cross-Selling in Professional Services Firms",
+    "Stoicism and Private Equity",
+    "Defining Business Development"
+  ],
+  "episodes": [
+    {
+      "date": "2023-09-12",
+      "title": "Ask, Listen, Act: Enhancing Your Client Experience",
+      "guest": "Alyson Fieldman",
+      "minutes": 37
+    },
+    {
+      "date": "2023-08-22",
+      "title": "Disconnect to Connect: Transforming Your Workplace and Your Life",
+      "guest": "Amy Vetter",
+      "minutes": 46
+    },
+    {
+      "date": "2023-08-08",
+      "title": "Strategic Growth for Professional Services Firms",
+      "guest": "Gale Crosley",
+      "minutes": 52
+    },
+    {
+      "date": "2023-07-25",
+      "title": "The Power of Professional Empathy",
+      "guest": "Bruce Ditman",
+      "minutes": 53
+    },
+    {
+      "date": "2023-07-11",
+      "title": "The Nexus of Creativity and Entrepreneurship",
+      "guest": "Scott Scarano",
+      "minutes": 52
+    },
+    {
+      "date": "2023-06-27",
+      "title": "The Value of Thought Leadership",
+      "guest": "Elana Margulies Snyderman",
+      "minutes": 26
+    },
+    {
+      "date": "2023-06-20",
+      "title": "Successful Cross-Selling in Professional Services Firms",
+      "guest": "Timothy Keith",
+      "minutes": 41
+    },
+    {
+      "date": "2023-06-06",
+      "title": "Strategic Marketing for Private Equity and Deal Advisors",
+      "guest": "Jack Vawdrey",
+      "minutes": 44
+    },
+    {
+      "date": "2023-05-02",
+      "title": "The Power of Brand Recognition",
+      "guest": "Mike Jones",
+      "minutes": 44
+    },
+    {
+      "date": "2023-04-18",
+      "title": "Giving Emotions a Seat at the Table",
+      "guest": "Denise Logan",
+      "minutes": 56
+    },
+    {
+      "date": "2023-04-04",
+      "title": "Empowering CPAs to Build and Scale Profitable Practices",
+      "guest": "Chase Birky",
+      "minutes": 51
+    },
+    {
+      "date": "2023-03-07",
+      "title": "Essential Skills for Business Development Success",
+      "guest": "Alex Egan",
+      "minutes": 43
+    },
+    {
+      "date": "2023-02-28",
+      "title": "Finding Passion in the Work You Do",
+      "guest": "Randy Crabtree",
+      "minutes": 38
+    },
+    {
+      "date": "2022-12-20",
+      "title": "Resilience Breeds Success",
+      "guest": "Lisa Howze",
+      "minutes": 32
+    },
+    {
+      "date": "2022-12-13",
+      "title": "Building Credibility to Facilitate Authentic Connections",
+      "guest": "George Sirignano",
+      "minutes": 42
+    },
+    {
+      "date": "2022-12-06",
+      "title": "Ask Questions to Uncover Opportunity",
+      "guest": "Gary Braun",
+      "minutes": 43
+    },
+    {
+      "date": "2022-11-29",
+      "title": "The Entrepreneur's Mindset",
+      "guest": "Isatou Smith",
+      "minutes": 44
+    },
+    {
+      "date": "2022-11-15",
+      "title": "Leading Through Challenging Situations",
+      "guest": "Susan Black-Beth",
+      "minutes": 48
+    },
+    {
+      "date": "2022-11-08",
+      "title": "Embrace Uncertainty & Take Risks",
+      "guest": "David Hartley",
+      "minutes": 48
+    },
+    {
+      "date": "2022-11-01",
+      "title": "Rethink Your Approach to Work",
+      "guest": "Dan Montgomery",
+      "minutes": 36
+    },
+    {
+      "date": "2022-10-25",
+      "title": "Increase Revenue with Client Advisory Services (CAS)",
+      "guest": "Ed Warren",
+      "minutes": 34
+    },
+    {
+      "date": "2022-10-18",
+      "title": "Drive Innovation with Curiosity & Discipline",
+      "guest": "Gary Thomson",
+      "minutes": 45
+    },
+    {
+      "date": "2022-10-11",
+      "title": "Earn Confidence and Play The Long Game",
+      "guest": "Meahgan O'Grady Martin",
+      "minutes": 36
+    },
+    {
+      "date": "2022-10-04",
+      "title": "Transform Your Leadership and Ignite Your Team",
+      "guest": "Dan Cremons",
+      "minutes": 43
+    },
+    {
+      "date": "2022-09-27",
+      "title": "Your Practice is an Entrepreneurial Endeavor",
+      "guest": "Jay Harrington",
+      "minutes": 52
+    },
+    {
+      "date": "2022-09-20",
+      "title": "Firm Leaders, What's on Your List?",
+      "guest": "Gary Shamis",
+      "minutes": 41
+    },
+    {
+      "date": "2022-09-13",
+      "title": "People Are the Most Important Asset",
+      "guest": "Paul Aversano",
+      "minutes": 46
+    },
+    {
+      "date": "2022-09-06",
+      "title": "How to Be Ahead of the Curve",
+      "guest": "Leon Brujis",
+      "minutes": 44
+    },
+    {
+      "date": "2022-08-30",
+      "title": "Subscription Model for Professionals",
+      "guest": "Ed Kless",
+      "minutes": 31
+    },
+    {
+      "date": "2022-08-23",
+      "title": "Cracking the Code to M&A Growth",
+      "guest": "John Bly",
+      "minutes": 36
+    },
+    {
+      "date": "2022-07-26",
+      "title": "The Human Capital Challenges of M&A",
+      "guest": "Jennifer Fondrevay",
+      "minutes": 38
+    },
+    {
+      "date": "2022-07-19",
+      "title": "The Future of How Clients Buy",
+      "guest": "Eric Gregg",
+      "minutes": 43
+    },
+    {
+      "date": "2022-07-06",
+      "title": "Consistently Invest in Growth",
+      "guest": "Maria Moss",
+      "minutes": 43
+    },
+    {
+      "date": "2022-05-10",
+      "title": "Be Curious and Invest in Yourself",
+      "guest": "Jeff Henningsen",
+      "minutes": 38
+    },
+    {
+      "date": "2022-04-05",
+      "title": "Make an Impact and Build a Scalable Life",
+      "guest": "Brett Hickey",
+      "minutes": 38
+    },
+    {
+      "date": "2022-03-22",
+      "title": "Hire Smart People and Get Out of The Way",
+      "guest": "Tyler Fair",
+      "minutes": 22
+    },
+    {
+      "date": "2022-03-09",
+      "title": "Human Connection Catalyst",
+      "guest": "Thom Singer",
+      "minutes": 39
+    },
+    {
+      "date": "2022-02-17",
+      "title": "Create Value Through Content",
+      "guest": "George Khalife",
+      "minutes": 48
+    },
+    {
+      "date": "2022-02-08",
+      "title": "Taking Control of Your Personal Brand",
+      "guest": "Lydia Michael",
+      "minutes": 36
+    },
+    {
+      "date": "2022-02-01",
+      "title": "Diversity Equals Alpha",
+      "guest": "Leon Brujis",
+      "minutes": 43
+    },
+    {
+      "date": "2022-02-01",
+      "title": "Bring Action and Drive Diversity",
+      "guest": "Brandon Hawkins",
+      "minutes": 39
+    },
+    {
+      "date": "2022-02-01",
+      "title": "Financial Literacy Is Critical",
+      "guest": "Karen A Clark",
+      "minutes": 34
+    },
+    {
+      "date": "2022-02-01",
+      "title": "Look For the Next Generation",
+      "guest": "Marcia Nelson",
+      "minutes": 28
+    },
+    {
+      "date": "2022-02-01",
+      "title": "Why Diversity Matters",
+      "guest": "Martin Okner & Thomas Bohn",
+      "minutes": 47
+    },
+    {
+      "date": "2022-02-01",
+      "title": "Everyone's Path is Different",
+      "guest": "Charmone Adams",
+      "minutes": 30
+    },
+    {
+      "date": "2022-02-01",
+      "title": "Creating an Inclusive Culture",
+      "guest": "Joshua Berggrun",
+      "minutes": 26
+    },
+    {
+      "date": "2022-02-01",
+      "title": "Create Opportunities for Nontraditional Talent",
+      "guest": "Michelle Chao",
+      "minutes": 23
+    },
+    {
+      "date": "2022-02-01",
+      "title": "Don't Make Assumptions",
+      "guest": "Ariail Barker",
+      "minutes": 32
+    },
+    {
+      "date": "2022-02-01",
+      "title": "Demystifying Diversity",
+      "guest": "Ernie Lyles",
+      "minutes": 36
+    },
+    {
+      "date": "2022-01-31",
+      "title": "Make Time for Growth",
+      "guest": "Ryan Cutter",
+      "minutes": 27
+    },
+    {
+      "date": "2022-01-25",
+      "title": "Networking and a Growth Mindset",
+      "guest": "Carrie Schochet",
+      "minutes": 26
+    },
+    {
+      "date": "2022-01-17",
+      "title": "Always Look for Opportunities to Learn and Grow",
+      "guest": "Elliott Holland",
+      "minutes": 39
+    },
+    {
+      "date": "2021-11-08",
+      "title": "Do What You Are Good At and Take Risks",
+      "guest": "Ken Marblestone",
+      "minutes": 47
+    },
+    {
+      "date": "2021-11-01",
+      "title": "Standing Out from the Crowd",
+      "guest": "Emily Ackerman",
+      "minutes": 35
+    },
+    {
+      "date": "2021-10-27",
+      "title": "The Art & Science of Business Development",
+      "guest": "Stephen Madsen",
+      "minutes": 55
+    },
+    {
+      "date": "2021-10-20",
+      "title": "Be Resourceful & Build Your Network",
+      "guest": "Corrie Menary",
+      "minutes": 36
+    },
+    {
+      "date": "2021-10-11",
+      "title": "Use Your Platform to Add Value to Others",
+      "guest": "Paul Gray",
+      "minutes": 38
+    },
+    {
+      "date": "2021-09-20",
+      "title": "Stoicism and Private Equity",
+      "guest": "Leon Brujis",
+      "minutes": 41
+    },
+    {
+      "date": "2021-09-09",
+      "title": "Help Your Clients Solve Their \"Unknown Unknowns\"",
+      "guest": "Sheon Karol",
+      "minutes": 31
+    },
+    {
+      "date": "2021-08-30",
+      "title": "Building Value-Added Connections In Today's World",
+      "guest": "Adam Klein",
+      "minutes": 45
+    },
+    {
+      "date": "2021-08-18",
+      "title": "Professional Services Concierge",
+      "guest": "Lori Gleeman",
+      "minutes": 30
+    },
+    {
+      "date": "2021-08-09",
+      "title": "Mindsets That Drive Success in Business Development",
+      "guest": "Jim Ries",
+      "minutes": 47
+    },
+    {
+      "date": "2021-07-28",
+      "title": "Thinking Bigger Than Yourself",
+      "guest": "Charmone Adams",
+      "minutes": 35
+    },
+    {
+      "date": "2021-07-19",
+      "title": "Leading Your Team In Professional Services",
+      "guest": "Howie Siegal",
+      "minutes": 40
+    },
+    {
+      "date": "2021-07-07",
+      "title": "No One Size Fits All Approach",
+      "guest": "Mike Alberts",
+      "minutes": 41
+    },
+    {
+      "date": "2021-06-23",
+      "title": "Leading Through Change",
+      "guest": "Mark Walztoni",
+      "minutes": 45
+    },
+    {
+      "date": "2021-06-14",
+      "title": "Adapting to Change",
+      "guest": "Tom Boniface",
+      "minutes": 37
+    },
+    {
+      "date": "2021-06-03",
+      "title": "Leveraging Systems & Automations",
+      "guest": "Max Friar",
+      "minutes": 41
+    },
+    {
+      "date": "2021-05-24",
+      "title": "Personal Balanced Scorecard",
+      "guest": "Doug LaLone",
+      "minutes": 39
+    },
+    {
+      "date": "2021-05-13",
+      "title": "Authentic Leadership",
+      "guest": "Ben Vance",
+      "minutes": 46
+    },
+    {
+      "date": "2021-05-05",
+      "title": "Disruptive Leadership",
+      "guest": "Thomas Bohn",
+      "minutes": 55
+    },
+    {
+      "date": "2021-04-26",
+      "title": "An Open Discussion on Diversity",
+      "guest": "Christine Nowaczyk & Rich Grant",
+      "minutes": 47
+    },
+    {
+      "date": "2021-04-15",
+      "title": "Authenticity & Diversity Part #2",
+      "guest": "Jamil Sanders",
+      "minutes": 38
+    },
+    {
+      "date": "2021-04-06",
+      "title": "Authenticity & Diversity Part #1",
+      "guest": "Jamil Sanders",
+      "minutes": 45
+    },
+    {
+      "date": "2021-03-30",
+      "title": "Shift Your Mindset and Embrace Your Authentic Self",
+      "guest": "Dan Lee",
+      "minutes": 38
+    },
+    {
+      "date": "2021-03-23",
+      "title": "Don't Let Fear Get in the Way of an Authentic You",
+      "guest": "Stephanie Gaffin",
+      "minutes": 40
+    },
+    {
+      "date": "2021-03-16",
+      "title": "Find Passion to Fuel Authenticity",
+      "guest": "Amy Whipple",
+      "minutes": 40
+    },
+    {
+      "date": "2021-03-09",
+      "title": "Authenticity and Business Development",
+      "guest": "Jeremy Holland & Grant Marcks",
+      "minutes": 41
+    },
+    {
+      "date": "2021-03-02",
+      "title": "Set the Right Expectations with Clients & Prospects",
+      "guest": "Rob Meyers",
+      "minutes": 40
+    },
+    {
+      "date": "2021-02-23",
+      "title": "Accidentally Landing in a Business Development Role",
+      "guest": "Ryan Grand",
+      "minutes": 41
+    },
+    {
+      "date": "2021-02-16",
+      "title": "Defining Business Development",
+      "guest": "Polly Mack & Heather Madland",
+      "minutes": 57
+    },
+    {
+      "date": "2021-02-09",
+      "title": "Your Personal Brand Gap Analysis",
+      "guest": "Kyle Lindenboom",
+      "minutes": 40
+    },
+    {
+      "date": "2021-02-02",
+      "title": "Long-Term Business Development Success",
+      "guest": "Mark Bober",
+      "minutes": 36
+    },
+    {
+      "date": "2021-01-26",
+      "title": "Growth Habits For Success",
+      "guest": "Bob Doyle",
+      "minutes": 39
+    },
+    {
+      "date": "2021-01-19",
+      "title": "Staying Focused On Growth",
+      "guest": "Mike Witzke",
+      "minutes": 34
+    },
+    {
+      "date": "2021-01-13",
+      "title": "Continually Seek Growth Opportunities",
+      "guest": "Elliott Holland",
+      "minutes": 35
+    },
+    {
+      "date": "2021-01-08",
+      "title": "Mindset: The Key to Professional Growth",
+      "guest": "Dustin Hill",
+      "minutes": 40
+    },
+    {
+      "date": "2020-11-17",
+      "title": "Investing in People",
+      "guest": "Jeremy Holland",
+      "minutes": 30
+    },
+    {
+      "date": "2020-11-10",
+      "title": "The Power of Resiliency",
+      "guest": "Kurt Wilkin",
+      "minutes": 26
+    },
+    {
+      "date": "2020-11-03",
+      "title": "The Art of Managing Up, Down & Sideways",
+      "guest": "Michelle Acciavatti",
+      "minutes": 26
+    },
+    {
+      "date": "2020-10-27",
+      "title": "Personal and Professional Benefits of Networking",
+      "guest": "Dillon Zwick",
+      "minutes": 27
+    },
+    {
+      "date": "2020-10-20",
+      "title": "Your Professional Brand Development",
+      "guest": "Steve Adamjee",
+      "minutes": 23
+    },
+    {
+      "date": "2020-10-13",
+      "title": "The Power of a Positive Mindset",
+      "guest": "Carrie Schochet",
+      "minutes": 28
+    },
+    {
+      "date": "2020-10-06",
+      "title": "Achieving Authenticity",
+      "guest": "Jamil Sanders",
+      "minutes": 26
+    },
+    {
+      "date": "2020-09-29",
+      "title": "Leveraging Social Media to Enact Positive Change",
+      "guest": "George Khalife",
+      "minutes": 31
+    },
+    {
+      "date": "2020-09-22",
+      "title": "Bringing People Together and Being a Connector",
+      "guest": "Benny Mathew",
+      "minutes": 21
+    },
+    {
+      "date": "2020-09-15",
+      "title": "Importance of Mental Health as a Professional",
+      "guest": "Erik Daly",
+      "minutes": 37
+    },
+    {
+      "date": "2020-09-08",
+      "title": "Human Bandwidth: Expanding Your Life",
+      "guest": "Leon LaBrecque",
+      "minutes": 30
+    },
+    {
+      "date": "2020-09-01",
+      "title": "Lessons Learned from Working Remotely",
+      "guest": "Brendan McKay",
+      "minutes": 36
+    },
+    {
+      "date": "2020-08-25",
+      "title": "Relationship & Responsiveness Matter",
+      "guest": "Jessica Ginsberg",
+      "minutes": 25
+    },
+    {
+      "date": "2020-08-18",
+      "title": "Investing in Your Growth & Development",
+      "guest": "Lenny Dacanay",
+      "minutes": 22
+    },
+    {
+      "date": "2020-08-11",
+      "title": "Communication is Key",
+      "guest": "Christopher Letts",
+      "minutes": 29
+    },
+    {
+      "date": "2020-08-04",
+      "title": "Getting Comfortable in Uncomfortable Situations",
+      "guest": "Rich Grant",
+      "minutes": 35
+    },
+    {
+      "date": "2020-07-28",
+      "title": "Serve on a Board, Follow-Up is Critical & Identify Good Mentors",
+      "guest": "Karin Kovacic",
+      "minutes": 28
+    },
+    {
+      "date": "2020-07-21",
+      "title": "Build Your Community & Pay It Forward",
+      "guest": "Eric Fischer",
+      "minutes": 23
+    },
+    {
+      "date": "2020-07-14",
+      "title": "Leadership is a Behavior Not a Title",
+      "guest": "Howie Siegal",
+      "minutes": 26
+    },
+    {
+      "date": "2020-07-07",
+      "title": "Grow Your Relationships and Serve Your Clients",
+      "guest": "James Reid",
+      "minutes": 24
+    },
+    {
+      "date": "2020-06-30",
+      "title": "People Are Interesting & The Power of Trust",
+      "guest": "Kim Easterle Mattes",
+      "minutes": 19
+    },
+    {
+      "date": "2020-06-23",
+      "title": "Building Out Your Internal and External Network",
+      "guest": "David Swatosh",
+      "minutes": 25
+    },
+    {
+      "date": "2020-06-16",
+      "title": "Keeping your Relationship Equity in the Black",
+      "guest": "Grant Marcks",
+      "minutes": 35
+    },
+    {
+      "date": "2020-06-11",
+      "title": "Intentionality and a Positive Mental Attitude",
+      "guest": "Tom Boniface",
+      "minutes": 29
+    },
+    {
+      "date": "2020-06-10",
+      "title": "Building Connections & Taking Ownership",
+      "guest": "Gary Lewis",
+      "minutes": 36
+    }
+  ]
+}
