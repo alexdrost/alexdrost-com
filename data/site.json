@@ -2,16 +2,59 @@
   "_comment": "Single source of truth for which routes exist. `file` paths are relative to publicDir. sitemap.xml is generated from `routes` — add a route here and run `node tools/build.mjs` whenever a Phase B page or a Thoughts post ships. Never hand-edit sitemap.xml.",
   "publicDir": "public",
   "origin": "https://alexdrost.com",
-  "phase": "A",
+  "phase": "B",
   "routes": [
-    { "path": "/",          "file": "index.html",     "title": "Alex Drost | Advisor, Speaker & CPA — Detroit, MI" },
-    { "path": "/about",     "file": "about.html",     "title": "About Alex Drost | Advisor, Speaker & CPA" },
-    { "path": "/bookshelf", "file": "bookshelf.html", "title": "What I'm Reading | Alex Drost" },
-    { "path": "/connect",   "file": "connect.html",   "title": "Contact Alex Drost | Speaking & Advisory Inquiries" }
+    {
+      "path": "/",
+      "file": "index.html",
+      "title": "Alex Drost | Advisor, Speaker & CPA — Detroit, MI"
+    },
+    {
+      "path": "/about",
+      "file": "about.html",
+      "title": "About Alex Drost | Advisor, Speaker & CPA"
+    },
+    {
+      "path": "/bookshelf",
+      "file": "bookshelf.html",
+      "title": "What I'm Reading | Alex Drost"
+    },
+    {
+      "path": "/connect",
+      "file": "connect.html",
+      "title": "Contact Alex Drost | Speaking & Advisory Inquiries"
+    },
+    {
+      "path": "/advising",
+      "file": "advising.html",
+      "title": "Advising | Alex Drost — Strategy, Business Models & Execution"
+    },
+    {
+      "path": "/built",
+      "file": "built.html",
+      "title": "Built | Alex Drost — Software from an Accountant"
+    },
+    {
+      "path": "/podcast",
+      "file": "podcast.html",
+      "title": "Branch Out Podcast | Alex Drost"
+    },
+    {
+      "path": "/talks",
+      "file": "talks.html",
+      "title": "Talks | Alex Drost"
+    }
   ],
   "phaseB": [
-    { "path": "/thoughts",  "title": "Thoughts | Alex Drost",  "shipsWhen": "2 pieces written" },
-    { "path": "/speaking",  "title": "Speaking | Alex Drost",  "shipsWhen": "Real topics + real venues supplied" },
-    { "path": "/[tbd]",     "title": "TBD",                    "shipsWhen": "Page name + contents decided (recommendation: “Off the Clock”)" }
+    {
+      "path": "/thoughts",
+      "title": "Thoughts | Alex Drost",
+      "shipsWhen": "2 written pieces"
+    },
+    {
+      "path": "/[tbd]",
+      "title": "TBD",
+      "shipsWhen": "Page name + contents decided (recommendation: “Off the Clock”)"
+    }
   ]
 }

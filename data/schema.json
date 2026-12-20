@@ -1,19 +1,17 @@
 {
-  "_comment": "CANONICAL Person JSON-LD for the whole portfolio, transcribed from the Notion note 'Drost web portfolio — credential blocks, sameAs array, and Person/Organization JSON-LD' (rev. 2026-08-01). `tools/build.mjs` injects this into every page so the sameAs array is byte-identical everywhere by construction rather than by discipline. Edit here, run the build, never hand-edit the <script type=application/ld+json> blocks in the HTML. When drost.group or branchoutpodcast.com go live, add them to sameAs here and rebuild — one edit updates all four pages.",
-
+  "_comment": "CANONICAL Person JSON-LD for the whole portfolio, transcribed from the Notion note 'Drost web portfolio — credential blocks, sameAs array, and Person/Organization JSON-LD' (rev. 2026-11-08: jobTitle is now \"Strategic Advisor\"; sameAs is the eleven-node array). tools/build.mjs injects this into every page so the sameAs array is byte-identical everywhere by construction rather than by discipline. Edit here, run the build, never hand-edit the <script type=application/ld+json> blocks in the HTML.",
   "_sameAsDeviations": {
-    "businessofaccounting.com": "Notion lists https://businessofaccounting.com. That domain is NXDOMAIN. The live property is https://thebusinessofaccounting.com (which is what drost.us links to). Corrected — Notion's reasoning for including it is right, the URL had a typo.",
-    "drost.group": "Notion lists https://drost.group. That domain is NXDOMAIN as of 2026-08-01. Held out under Notion's own stated standard — the same one it applies to branchoutpodcast.com: a domain that is owned but not live does not go in sameAs. Add on launch.",
-    "alex.drost.us": "Kept per the canonical array, but it currently 302-redirects to drost.us rather than serving its own page. Worth fixing at the source.",
+    "businessofaccounting.com": "Corrected to https://thebusinessofaccounting.com. The Notion note was fixed on 2026-09-14 and now matches.",
+    "drost.group": "Held out on 2026-08-01 because it was NXDOMAIN. It now resolves, so it is back in the array per the canonical Notion list. Confirm with `node tools/qa.mjs --links` that it actually serves a page before launch.",
+    "alex.drost.us": "Kept per the canonical array, but as of 2026-08-01 it 302-redirected to drost.us rather than serving its own page. Worth fixing at the source — a redirect target is a wasted node.",
     "alexdrost.com": "Self-reference retained deliberately, per Notion: search engines ignore self-references, and one byte-identical array everywhere beats nine hand-maintained variants. This SUPERSEDES the Build Handoff QA item 'sameAs excludes alexdrost.com itself' — the Notion note is newer and is designated canonical."
   },
-
   "person": {
     "@context": "https://schema.org",
     "@type": "Person",
     "@id": "https://alexdrost.com/#person",
     "name": "Alex Drost",
-    "jobTitle": "Advisor & Speaker",
+    "jobTitle": "Strategic Advisor",
     "description": "CPA and advisor who sees the through-line — connecting business models, strategy, and execution.",
     "url": "https://alexdrost.com",
     "image": "https://alexdrost.com/alex-drost.jpg",
@@ -33,8 +31,14 @@
       }
     },
     "alumniOf": [
-      { "@type": "CollegeOrUniversity", "name": "Northwood University" },
-      { "@type": "CollegeOrUniversity", "name": "Walsh College" }
+      {
+        "@type": "CollegeOrUniversity",
+        "name": "Northwood University"
+      },
+      {
+        "@type": "CollegeOrUniversity",
+        "name": "Walsh College"
+      }
     ],
     "worksFor": {
       "@type": "Organization",
@@ -53,28 +57,36 @@
     ],
     "sameAs": [
       "https://alexdrost.com",
+      "https://drost.group",
       "https://drost.us",
       "https://alex.drost.us",
       "https://bookshelf.drost.us",
       "https://vibe.drost.us",
       "https://thebusinessofaccounting.com",
       "https://connection.builders",
-      "https://www.linkedin.com/in/adrost/"
+      "https://www.linkedin.com/in/adrost/",
+      "https://podcasts.apple.com/us/podcast/branch-out-a-podcast-from-connection-builders/id1514604832",
+      "https://open.spotify.com/show/6l5HvlkDpw4aRj6FTBjsYE"
     ]
   },
-
   "_pageGated": "Fields that make a factual claim ship ONLY on the pages that visibly display them. Every page carries the same @id, so the graph still resolves to a single entity — the claims simply aren't asserted where they aren't shown. Add a page here only after the corresponding content is visible on it.",
   "pageGated": {
-    "hasCredential": ["/about"],
-    "alumniOf": ["/about"],
-    "worksFor": ["/about"],
-    "address": ["/about", "/connect"]
+    "hasCredential": [
+      "/about"
+    ],
+    "alumniOf": [
+      "/about"
+    ],
+    "worksFor": [
+      "/about"
+    ],
+    "address": [
+      "/about",
+      "/connect"
+    ]
   },
-
   "_pending": {
     "branchoutpodcast.com": "Domain owned, site not live. Add to sameAs on launch.",
-    "drost.group": "Add to sameAs on launch.",
-    "podcastShowUrls": "Apple Podcasts and Spotify show URLs for Branch Out — strong third-party corroborating nodes once supplied.",
     "organizationBlock": "The ProfessionalService/Organization JSON-LD in the Notion note belongs on drost.group, not here. Phone (248-544-7007) lives there and NEVER on the Person."
   }
 }

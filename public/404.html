@@ -6,64 +6,83 @@
 <title>Page not found | Alex Drost</title>
 <meta name="robots" content="noindex, follow">
 
-<link rel="preload" href="/assets/fonts/fraunces-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/instrument-serif-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/css/site.css">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 
 <!-- No JSON-LD and no canonical here on purpose: this page is noindex, and a
      404 must never assert entity data or claim to be a real URL. It is also
-     deliberately NOT in data/site.json → routes, so it stays out of sitemap.xml. -->
+     deliberately NOT in data/site.json → routes, so it stays out of the sitemap. -->
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
-<header class="masthead">
-  <div class="wrap masthead__inner">
-    <a class="wordmark" href="/">Alex Drost</a>
-    <nav class="nav" aria-label="Primary">
-      <a href="/">Home</a>
-      <a href="/about">About</a>
-      <a href="/bookshelf">Bookshelf</a>
-      <a href="/connect">Connect</a>
-    </nav>
-  </div>
-</header>
+<div class="frame">
 
-<main id="main">
-  <section class="hero">
-    <div class="wrap">
-      <p class="eyebrow">404</p>
-      <h1>That page isn't here</h1>
-      <div class="prose">
-        <p class="lede">Either it moved or it never existed. Both happen.</p>
+  <header class="top">
+    <div class="inner">
+      <a class="mark" href="/">ALEX DROST<span class="dot"> ●</span></a>
+      <nav class="nav" aria-label="Primary">
+        <a href="/">Index</a>
+        <a href="/about">About</a>
+        <a href="/advising">Advising</a>
+        <a href="/built">Built</a>
+        <a href="/podcast">Podcast</a>
+        <a href="/bookshelf">Reading</a>
+        <a href="/connect">Connect</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+  <section class="hero hero--page">
+    <div class="row">
+      <div class="rail"><span class="lab"><span class="n">§</span> 404</span></div>
+      <div>
+        <h1>That page<em>isn't here</em></h1>
+        <p class="claim">Either it moved or it never existed. <span class="hl">Both happen</span>.</p>
       </div>
     </div>
   </section>
 
   <section>
-    <div class="wrap">
-      <p class="eyebrow">Try one of these</p>
-      <ul class="links">
-        <li><a href="/about">About</a> <span>The longer version</span></li>
-        <li><a href="/bookshelf">Bookshelf</a> <span>A few of the books that stuck</span></li>
-        <li><a href="/connect">Connect</a> <span>Get in touch</span></li>
-      </ul>
+    <div class="row">
+      <div class="rail"><span class="lab">Try one of these</span></div>
+      <div class="wrapx">
+        <table class="ledger">
+          <tbody>
+            <tr><td class="ttl ttl--nw"><a href="/about">About</a></td><td class="note">The longer version</td><td class="yr">/about</td></tr>
+            <tr><td class="ttl ttl--nw"><a href="/advising">Advising</a></td><td class="note">How I work with firms</td><td class="yr">/advising</td></tr>
+            <tr><td class="ttl ttl--nw"><a href="/built">Built</a></td><td class="note">Software I've made</td><td class="yr">/built</td></tr>
+            <tr><td class="ttl ttl--nw"><a href="/podcast">Branch Out</a></td><td class="note">The podcast archive</td><td class="yr">/podcast</td></tr>
+            <tr><td class="ttl ttl--nw"><a href="/bookshelf">Reading</a></td><td class="note">A few of the books that stuck</td><td class="yr">/bookshelf</td></tr>
+            <tr><td class="ttl ttl--nw"><a href="/connect">Connect</a></td><td class="note">Get in touch</td><td class="yr">/connect</td></tr>
+          </tbody>
+        </table>
+      </div>
     </div>
   </section>
-</main>
 
-<footer class="foot">
-  <div class="wrap foot__inner">
-    <nav aria-label="Footer">
-      <a href="/">Home</a>
-      <a href="/about">About</a>
-      <a href="/bookshelf">Bookshelf</a>
-      <a href="/connect">Connect</a>
-    </nav>
-    <p>© <span id="yr">2026</span> Alex Drost</p>
-  </div>
-</footer>
+  </main>
 
+  <footer class="foot">
+    <div class="inner">
+      <nav aria-label="Footer">
+        <a class="lab" href="/">Index</a>
+        <a class="lab" href="/about">About</a>
+        <a class="lab" href="/advising">Advising</a>
+        <a class="lab" href="/built">Built</a>
+        <a class="lab" href="/podcast">Podcast</a>
+        <a class="lab" href="/bookshelf">Reading</a>
+        <a class="lab" href="/connect">Connect</a>
+        <a class="lab" href="/talks">Talks</a>
+      </nav>
+      <span class="lab">© <span id="yr">2026</span> Alex Drost</span>
+    </div>
+  </footer>
+
+</div>
 <script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
 </body>
 </html>
